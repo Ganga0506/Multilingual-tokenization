@@ -1,0 +1,15 @@
+dataset,language,source,reason
+Tatoeba,Hindi,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,Hindi,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"
+Tatoeba,German,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,German,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"
+Tatoeba,Spanish,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,Spanish,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"
+Tatoeba,Marathi,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,Marathi,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"
+Tatoeba,Bengali,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,Bengali,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"
+Tatoeba,Tamil,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,Tamil,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"
+Tatoeba,Urdu,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,Urdu,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"

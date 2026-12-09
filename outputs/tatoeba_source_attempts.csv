@@ -1,0 +1,3 @@
+dataset,language,source,reason
+Tatoeba,Hindi,Helsinki-NLP/tatoeba_mt,DatasetNotFoundError: Dataset 'Helsinki-NLP/tatoeba_mt' is a gated dataset on the Hub. You must be authenticated to access it.
+Tatoeba,Hindi,Helsinki-NLP/tatoeba,"RuntimeError: Dataset scripts are no longer supported, but found tatoeba.py"

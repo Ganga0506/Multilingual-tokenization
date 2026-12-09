@@ -1,0 +1,2 @@
+dataset,language,config,split,found,usable_pairs,selected_pairs,decision,source,revision
+Tatoeba,Hindi,eng-hin,test,True,4999,1000,Kept,https://raw.githubusercontent.com/Helsinki-NLP/Tatoeba-Challenge/bd05f087e91e359a88594bd6d6c99a079e0ac621/data/release/test/v2023-09-26/tatoeba-test-v2023-09-26.eng-hin.txt.gz,bd05f087e91e359a88594bd6d6c99a079e0ac621
