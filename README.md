@@ -4,11 +4,9 @@ This LING3000 Honors conversion notebook compares five methods on all 1,012 alig
 
 ## Run in Google Colab
 
-1. Download `multilingual_tokenization.ipynb` and open it with **File → Upload notebook** in [Google Colab](https://colab.research.google.com/).
+1. Download `multilingual_tokenization.ipynb` and open it with [Google Colab](https://colab.research.google.com/).
 2. Choose **Runtime → Change runtime type → CPU**, then **Runtime → Run all**.
 3. Download the CSVs, PNGs, and Markdown from **Files → outputs** before the runtime ends. The full-results appendix is part of the project folder. Running the notebook in Colab regenerates the main report.
-
-The first run needs internet access for packages and public downloads. It needs no GPU, paid API, API key, Hugging Face login, or model weights.
 
 ## Run locally
 
