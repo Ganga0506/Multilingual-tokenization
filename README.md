@@ -50,7 +50,7 @@ The notebook reports the mean and median of ratios to each sentence’s own Engl
 
 Running the notebook creates the per-sentence counts, pair ratios, sampled text, and diagnostic CSVs in `outputs/`. Those files are generated locally and are not stored in the repository.
 
-The [full appendix](outputs/full/) preserves key exports from the earlier run with all 10 tokenizers, 8 FLORES languages, and 7 requested Tatoeba pairs. Six Tatoeba pairs were included after screening, and Tamil–English was below the cutoff. The current notebook uses the reduced configuration and does not reproduce the full appendix.
+The [full appendix](outputs/full/) preserves key exports from the earlier run with 10 methods and eight original FLORES languages plus romanized Hindi. Seven Tatoeba pairs were screened and six were used. Tamil–English was below the cutoff. The current notebook uses the reduced configuration and does not reproduce the full appendix.
 
 ## Data attribution and licenses
 
