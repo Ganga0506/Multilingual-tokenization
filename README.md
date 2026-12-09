@@ -1,6 +1,6 @@
 # Exploring Multilingual Tokenization
 
-This LING3000 Honors conversion notebook compares seven methods on all 1,012 aligned FLORES-200 devtest rows and the original seed-42 sample of 1,000 English–Hindi Tatoeba pairs. The original full results, including all ten methods and the wider language coverage, are preserved unchanged in [`outputs/full/`](outputs/full/).
+This LING3000 Honors conversion notebook compares five methods on all 1,012 aligned FLORES-200 devtest rows and the original seed-42 sample of 1,000 English–Hindi Tatoeba pairs. The original full results, including all ten methods and the wider language coverage, are preserved unchanged in [`outputs/full/`](outputs/full/).
 
 ## Run in Google Colab
 
@@ -25,7 +25,7 @@ On Windows, activate a Python 3.12 virtual environment with `.venv\Scripts\Activ
 
 ## Main settings
 
-- **TOKENIZERS** · Whitespace words, Unicode code points, GPT-2 BPE, mBERT WordPiece, XLM-R Unigram, o200k_base, and BLOOM.
+- **TOKENIZERS** · Whitespace words, Unicode code points, GPT-2 BPE, mBERT WordPiece, and XLM-R Unigram.
 - **LANGUAGES** · English, Hindi, Hindi (romanized, rule-based), Marathi, and German.
 - **DATASETS** · FLORES-200 for all selected languages, and Tatoeba for English, Hindi, and Hindi (romanized, rule-based).
 

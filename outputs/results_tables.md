@@ -10,15 +10,13 @@ This report uses the notebook’s selected settings. The unchanged full results 
 
 ## Tokenizer vocabulary and coverage
 
-| dataset      | language      | tokenizer           | algorithm                    | vocabulary_size   | tokenizer_training_data                           | source                                                                                                |
-|:-------------|:--------------|:--------------------|:-----------------------------|:------------------|:--------------------------------------------------|:------------------------------------------------------------------------------------------------------|
-| All datasets | All languages | Whitespace words    | Whitespace splitting         | n/a               | n/a                                               | https://docs.python.org/3/library/stdtypes.html#str.split                                             |
-| All datasets | All languages | Unicode code points | Unicode code-point iteration | n/a               | n/a                                               | https://docs.python.org/3/howto/unicode.html                                                          |
-| All datasets | All languages | GPT-2 BPE           | Byte-level BPE               | 50257             | not documented                                    | https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf |
-| All datasets | All languages | mBERT WordPiece     | WordPiece                    | 119547            | Smoothed multilingual Wikipedia word counts       | https://github.com/google-research/bert/blob/master/multilingual.md#data-source-and-sampling          |
-| All datasets | All languages | XLM-R Unigram       | SentencePiece Unigram        | 250002            | Multilingual filtered Common Crawl text           | https://aclanthology.org/2020.acl-main.747.pdf                                                        |
-| All datasets | All languages | o200k_base          | Byte-level BPE               | 200000            | not documented                                    | https://github.com/openai/tiktoken/blob/0.12.0/tiktoken_ext/openai_public.py                          |
-| All datasets | All languages | BLOOM               | Byte-level BPE               | 250680            | Deduplicated subset of ROOTS, sampled by language | https://arxiv.org/html/2211.05100#S3.SS3                                                              |
+| dataset      | language      | tokenizer           | algorithm                    | vocabulary_size   | tokenizer_training_data                     | source                                                                                                |
+|:-------------|:--------------|:--------------------|:-----------------------------|:------------------|:--------------------------------------------|:------------------------------------------------------------------------------------------------------|
+| All datasets | All languages | Whitespace words    | Whitespace splitting         | n/a               | n/a                                         | https://docs.python.org/3/library/stdtypes.html#str.split                                             |
+| All datasets | All languages | Unicode code points | Unicode code-point iteration | n/a               | n/a                                         | https://docs.python.org/3/howto/unicode.html                                                          |
+| All datasets | All languages | GPT-2 BPE           | Byte-level BPE               | 50257             | not documented                              | https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf |
+| All datasets | All languages | mBERT WordPiece     | WordPiece                    | 119547            | Smoothed multilingual Wikipedia word counts | https://github.com/google-research/bert/blob/master/multilingual.md#data-source-and-sampling          |
+| All datasets | All languages | XLM-R Unigram       | SentencePiece Unigram        | 250002            | Multilingual filtered Common Crawl text     | https://aclanthology.org/2020.acl-main.747.pdf                                                        |
 
 ## FLORES-200 sentence metrics
 
@@ -49,16 +47,6 @@ This report uses the notebook’s selected settings. The unchanged full results 
 | FLORES-200 | Marathi                       | XLM-R Unigram       | 250002            |        1012 |                  18.820 |                     36.887 |                  1.976 | 0.0                  |
 | FLORES-200 | German                        | XLM-R Unigram       | 250002            |        1012 |                  21.502 |                     35.495 |                  1.666 | 0.0                  |
 | FLORES-200 | Hindi (romanized, rule-based) | XLM-R Unigram       | 250002            |        1012 |                  25.339 |                     64.380 |                  2.559 | 0.0368363697757586   |
-| FLORES-200 | English                       | o200k_base          | 200000            |        1012 |                  21.641 |                     26.554 |                  1.236 | n/a                  |
-| FLORES-200 | Hindi                         | o200k_base          | 200000            |        1012 |                  25.339 |                     41.746 |                  1.670 | n/a                  |
-| FLORES-200 | Marathi                       | o200k_base          | 200000            |        1012 |                  18.820 |                     48.205 |                  2.585 | n/a                  |
-| FLORES-200 | German                        | o200k_base          | 200000            |        1012 |                  21.502 |                     34.806 |                  1.635 | n/a                  |
-| FLORES-200 | Hindi (romanized, rule-based) | o200k_base          | 200000            |        1012 |                  25.339 |                     67.686 |                  2.691 | n/a                  |
-| FLORES-200 | English                       | BLOOM               | 250680            |        1012 |                  21.641 |                     27.091 |                  1.262 | n/a                  |
-| FLORES-200 | Hindi                         | BLOOM               | 250680            |        1012 |                  25.339 |                     34.624 |                  1.382 | n/a                  |
-| FLORES-200 | Marathi                       | BLOOM               | 250680            |        1012 |                  18.820 |                     33.019 |                  1.772 | n/a                  |
-| FLORES-200 | German                        | BLOOM               | 250680            |        1012 |                  21.502 |                     45.594 |                  2.141 | n/a                  |
-| FLORES-200 | Hindi (romanized, rule-based) | BLOOM               | 250680            |        1012 |                  25.339 |                     67.309 |                  2.675 | n/a                  |
 
 ## Tatoeba sentence metrics within bilingual groups
 
@@ -81,12 +69,6 @@ This report uses the notebook’s selected settings. The unchanged full results 
 | Tatoeba   | English                       | XLM-R Unigram       | 250002            |        1000 |                   5.623 |                      7.699 |                  1.445 | 0.0                 |
 | Tatoeba   | Hindi                         | XLM-R Unigram       | 250002            |        1000 |                   6.235 |                      9.031 |                  1.519 | 0.0                 |
 | Tatoeba   | Hindi (romanized, rule-based) | XLM-R Unigram       | 250002            |        1000 |                   6.235 |                     15.176 |                  2.520 | 0.03294675803900896 |
-| Tatoeba   | English                       | o200k_base          | 200000            |        1000 |                   5.623 |                      6.861 |                  1.273 | n/a                 |
-| Tatoeba   | Hindi                         | o200k_base          | 200000            |        1000 |                   6.235 |                     10.251 |                  1.746 | n/a                 |
-| Tatoeba   | Hindi (romanized, rule-based) | o200k_base          | 200000            |        1000 |                   6.235 |                     15.901 |                  2.640 | n/a                 |
-| Tatoeba   | English                       | BLOOM               | 250680            |        1000 |                   5.623 |                      6.945 |                  1.293 | n/a                 |
-| Tatoeba   | Hindi                         | BLOOM               | 250680            |        1000 |                   6.235 |                      8.575 |                  1.456 | n/a                 |
-| Tatoeba   | Hindi (romanized, rule-based) | BLOOM               | 250680            |        1000 |                   6.235 |                     15.840 |                  2.624 | n/a                 |
 
 ## FLORES-200 · ratios to paired English
 
@@ -117,16 +99,6 @@ This report uses the notebook’s selected settings. The unchanged full results 
 | FLORES-200 | All languages   | Marathi                       | XLM-R Unigram       | 250002            |          1012 |        1.223 |          1.212 |
 | FLORES-200 | All languages   | German                        | XLM-R Unigram       | 250002            |          1012 |        1.174 |          1.160 |
 | FLORES-200 | All languages   | Hindi (romanized, rule-based) | XLM-R Unigram       | 250002            |          1012 |        2.144 |          2.118 |
-| FLORES-200 | All languages   | English                       | o200k_base          | 200000            |          1012 |        1.000 |          1.000 |
-| FLORES-200 | All languages   | Hindi                         | o200k_base          | 200000            |          1012 |        1.586 |          1.567 |
-| FLORES-200 | All languages   | Marathi                       | o200k_base          | 200000            |          1012 |        1.831 |          1.800 |
-| FLORES-200 | All languages   | German                        | o200k_base          | 200000            |          1012 |        1.316 |          1.300 |
-| FLORES-200 | All languages   | Hindi (romanized, rule-based) | o200k_base          | 200000            |          1012 |        2.575 |          2.545 |
-| FLORES-200 | All languages   | English                       | BLOOM               | 250680            |          1012 |        1.000 |          1.000 |
-| FLORES-200 | All languages   | Hindi                         | BLOOM               | 250680            |          1012 |        1.288 |          1.273 |
-| FLORES-200 | All languages   | Marathi                       | BLOOM               | 250680            |          1012 |        1.226 |          1.222 |
-| FLORES-200 | All languages   | German                        | BLOOM               | 250680            |          1012 |        1.694 |          1.667 |
-| FLORES-200 | All languages   | Hindi (romanized, rule-based) | BLOOM               | 250680            |          1012 |        2.508 |          2.474 |
 
 ## Tatoeba · ratios to paired English
 
@@ -147,12 +119,6 @@ This report uses the notebook’s selected settings. The unchanged full results 
 | Tatoeba   | Hindi           | English                       | XLM-R Unigram       | 250002            |          1000 |        1.000 |          1.000 |
 | Tatoeba   | Hindi           | Hindi                         | XLM-R Unigram       | 250002            |          1000 |        1.199 |          1.162 |
 | Tatoeba   | Hindi           | Hindi (romanized, rule-based) | XLM-R Unigram       | 250002            |          1000 |        2.007 |          2.000 |
-| Tatoeba   | Hindi           | English                       | o200k_base          | 200000            |          1000 |        1.000 |          1.000 |
-| Tatoeba   | Hindi           | Hindi                         | o200k_base          | 200000            |          1000 |        1.530 |          1.500 |
-| Tatoeba   | Hindi           | Hindi (romanized, rule-based) | o200k_base          | 200000            |          1000 |        2.350 |          2.286 |
-| Tatoeba   | Hindi           | English                       | BLOOM               | 250680            |          1000 |        1.000 |          1.000 |
-| Tatoeba   | Hindi           | Hindi                         | BLOOM               | 250680            |          1000 |        1.261 |          1.200 |
-| Tatoeba   | Hindi           | Hindi (romanized, rule-based) | BLOOM               | 250680            |          1000 |        2.307 |          2.250 |
 
 ## Hindi in two scripts · matched with English
 
@@ -188,33 +154,13 @@ This report uses the notebook’s selected settings. The unchanged full results 
 | Tatoeba    | Hindi           | Hindi                         | XLM-R Unigram       | 250002            |          1000 |        1.199 |          1.162 |
 | FLORES-200 | All languages   | Hindi (romanized, rule-based) | XLM-R Unigram       | 250002            |          1012 |        2.144 |          2.118 |
 | Tatoeba    | Hindi           | Hindi (romanized, rule-based) | XLM-R Unigram       | 250002            |          1000 |        2.007 |          2.000 |
-| FLORES-200 | All languages   | English                       | o200k_base          | 200000            |          1012 |        1.000 |          1.000 |
-| Tatoeba    | Hindi           | English                       | o200k_base          | 200000            |          1000 |        1.000 |          1.000 |
-| FLORES-200 | All languages   | Hindi                         | o200k_base          | 200000            |          1012 |        1.586 |          1.567 |
-| Tatoeba    | Hindi           | Hindi                         | o200k_base          | 200000            |          1000 |        1.530 |          1.500 |
-| FLORES-200 | All languages   | Hindi (romanized, rule-based) | o200k_base          | 200000            |          1012 |        2.575 |          2.545 |
-| Tatoeba    | Hindi           | Hindi (romanized, rule-based) | o200k_base          | 200000            |          1000 |        2.350 |          2.286 |
-| FLORES-200 | All languages   | English                       | BLOOM               | 250680            |          1012 |        1.000 |          1.000 |
-| Tatoeba    | Hindi           | English                       | BLOOM               | 250680            |          1000 |        1.000 |          1.000 |
-| FLORES-200 | All languages   | Hindi                         | BLOOM               | 250680            |          1012 |        1.288 |          1.273 |
-| Tatoeba    | Hindi           | Hindi                         | BLOOM               | 250680            |          1000 |        1.261 |          1.200 |
-| FLORES-200 | All languages   | Hindi (romanized, rule-based) | BLOOM               | 250680            |          1012 |        2.508 |          2.474 |
-| Tatoeba    | Hindi           | Hindi (romanized, rule-based) | BLOOM               | 250680            |          1000 |        2.307 |          2.250 |
 
 ## Observations
 
-**FLORES-200.** The mean ratio was lower for Hindi (romanized, rule-based) in **1 of 7 comparable methods**.
+**FLORES-200.** The mean ratio was lower for Hindi (romanized, rule-based) in **1 of 5 comparable methods**.
 
 - GPT-2 BPE averaged **7.51×** for Hindi and **3.33×** for Hindi (romanized, rule-based).
 
-- o200k_base averaged **1.59×** for Hindi and **2.58×** for Hindi (romanized, rule-based).
-
-- BLOOM averaged **1.29×** for Hindi and **2.51×** for Hindi (romanized, rule-based).
-
-**Tatoeba.** The mean ratio was lower for Hindi (romanized, rule-based) in **1 of 7 comparable methods**.
+**Tatoeba.** The mean ratio was lower for Hindi (romanized, rule-based) in **1 of 5 comparable methods**.
 
 - GPT-2 BPE averaged **6.27×** for Hindi and **3.03×** for Hindi (romanized, rule-based).
-
-- o200k_base averaged **1.53×** for Hindi and **2.35×** for Hindi (romanized, rule-based).
-
-- BLOOM averaged **1.26×** for Hindi and **2.31×** for Hindi (romanized, rule-based).
