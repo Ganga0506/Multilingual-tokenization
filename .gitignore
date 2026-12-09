@@ -23,3 +23,11 @@ env/
 *.swp
 *.swo
 *~
+
+# Main-run CSVs generated locally
+/outputs/pair_token_ratios.csv
+/outputs/sampled_pairs.csv
+/outputs/sentence_token_counts.csv
+/outputs/tatoeba_sampled_pairs.csv
+/outputs/tatoeba_source_attempts.csv
+/outputs/tokenizer_load_status.csv

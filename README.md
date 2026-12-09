@@ -39,15 +39,9 @@ The notebook reports the mean and median of ratios to each sentence’s own Engl
 
 | File in `outputs/` | Contents |
 | --- | --- |
-| `sampled_pairs.csv` | Complete FLORES-200 rows and sampled English–Hindi Tatoeba text for the selected conditions. |
-| `tatoeba_sampled_pairs.csv` | Tatoeba text and its derived Hindi condition, with each matched English reference. |
 | `tatoeba_pair_availability.csv` | English–Hindi source, split, usable count, and sampling decision. |
-| `tatoeba_source_attempts.csv` | Failed source attempts and reasons for English–Hindi. |
 | `tokenizer_info.csv` | Selected methods’ algorithms, measured vocabulary sizes, pinned revisions, and documented training data. |
-| `tokenizer_load_status.csv` | Load status and reason for each attempted method. |
-| `sentence_token_counts.csv` | Sentence-level token and whitespace counts, tokens per word, and applicable unknown counts. |
 | `tokenization_summary.csv` | Aggregate counts, mean counts, and applicable unknown rates. |
-| `pair_token_ratios.csv` | Token counts and ratios to paired English for each sentence. |
 | `ratio_summary.csv` | Mean, median, range, and valid pair counts by language and method. |
 | `ratios_to_english.png` | Main comparison of Hindi, Marathi, and German on FLORES-200. |
 | `hindi_to_english_ratios.png` | FLORES-200 comparison of Hindi and Hindi (romanized, rule-based). |
@@ -56,7 +50,9 @@ The notebook reports the mean and median of ratios to each sentence’s own Engl
 | `average_tokens_per_word.png` | Single-panel FLORES-200 mean tokens per whitespace word. |
 | `results_tables.md` | Paste-ready Markdown tables from the reduced run. |
 
-The [full appendix](outputs/full/) contains the 17 original exports with their original names and contents, including the full language availability tables and the original figures.
+Running the notebook creates the per-sentence counts, pair ratios, sampled text, and diagnostic CSVs in `outputs/`. Those files are generated locally and are not stored in the repository.
+
+The [full appendix](outputs/full/) preserves key exports from the earlier run with all 10 tokenizers, 8 FLORES languages, and 7 requested Tatoeba pairs. Six Tatoeba pairs were included after screening, and Tamil–English was below the cutoff. The current notebook uses the reduced configuration and does not reproduce the full appendix.
 
 ## Data attribution and licenses
 
